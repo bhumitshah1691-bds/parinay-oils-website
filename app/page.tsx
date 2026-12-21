@@ -386,6 +386,13 @@ export default function HomePage() {
                 <span className={s.directValue}>+91 88660 99050</span>
               </span>
             </a>
+            <a href="tel:+919099000724" className={s.directItem}>
+              <Phone size={18} aria-hidden="true" />
+              <span>
+                <span className={s.directLabel}>Phone</span>
+                <span className={s.directValue}>+91 90990 00724</span>
+              </span>
+            </a>
             <a href="mailto:parinaytrade@gmail.com" className={s.directItem}>
               <Mail size={18} aria-hidden="true" />
               <span>

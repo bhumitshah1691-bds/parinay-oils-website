@@ -69,6 +69,13 @@ export default function Footer() {
                 </a>
               </li>
               <li>
+                <a href="tel:+919099000724"
+                  className="flex items-start gap-3 text-sm text-white/55 hover:text-white transition-colors py-1">
+                  <Phone size={15} className="flex-shrink-0 mt-0.5 text-[#C8960C]" />
+                  +91 90990 00724
+                </a>
+              </li>
+              <li>
                 <a href="mailto:parinaytrade@gmail.com"
                   className="flex items-start gap-3 text-sm text-white/55 hover:text-white transition-colors py-1 break-all">
                   <Mail size={15} className="flex-shrink-0 mt-0.5 text-[#C8960C]" />
@@ -78,8 +85,9 @@ export default function Footer() {
               <li className="flex items-start gap-3 text-sm text-white/55">
                 <MapPin size={15} className="flex-shrink-0 mt-0.5 text-[#C8960C]" />
                 <span className="leading-relaxed">
-                  114, 1st/F, Shri Ghantakarna Mall, Near Ghantakarna Market,
-                  Sarangpur, Ahmedabad, Gujarat – 380001, India
+                  Plot No. 41, 42 and 43, Swaminarayan Industrial Park,
+                  S.R. No. 194/1/P1, 194/1 and 194/P2, Village Sukhapar,
+                  Ta. Halvad, Dist. Morbi, Gujarat – 363330, India
                 </span>
               </li>
             </ul>

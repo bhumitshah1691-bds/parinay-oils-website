@@ -32,18 +32,18 @@ export default function ContactPage() {
             {/* Address */}
             <div>
               <h2 style={{ fontSize: '1.75rem', marginBottom: '1.5rem', color: '#0f3d28' }}>
-                Corporate Headquarters
+                Our Location
               </h2>
               
               <div className="info-card-light" style={{ marginBottom: '1.5rem' }}>
                 <h3 style={{ fontSize: '1rem', color: '#0f3d28', marginBottom: '0.75rem' }}>
-                  Registered Office
+                  Factory &amp; Godown
                 </h3>
                 <p style={{ color: '#444', margin: 0, lineHeight: '1.8' }}>
                   <strong>Parinay Go India LLP</strong><br />
-                  114, 1st/F, Shri Ghantakarna Mall,<br />
-                  Near Ghantakarna Market, Sarangpur,<br />
-                  Ahmedabad, Gujarat – 380001, India
+                  Plot No. 41, 42 and 43, Swaminarayan Industrial Park,<br />
+                  S.R. No. 194/1/P1, 194/1 and 194/P2, Village Sukhapar,<br />
+                  Ta. Halvad, Dist. Morbi, Gujarat – 363330, India
                 </p>
               </div>
 

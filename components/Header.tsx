@@ -1,6 +1,7 @@
 'use client'
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import { Menu, X } from 'lucide-react'
 
@@ -56,10 +57,19 @@ export default function Header() {
 
           <Link
             href="/"
-            className={`flex-shrink-0 font-display font-semibold text-lg md:text-xl tracking-tight transition-colors duration-300 ${
+            className={`${isHome ? 'flex items-center gap-2.5 md:gap-3 ' : ''}flex-shrink-0 font-display font-semibold text-lg md:text-xl tracking-tight transition-colors duration-300 ${
               isTransparent ? 'text-white hover:text-white/90' : 'text-[#1A1A1A] hover:text-[#2D6A2F]'
             }`}
           >
+            {isHome && (
+              // Gold emblem over the dark hero, full colour once the bar turns white
+              <span className="relative block w-10 h-10 md:w-12 md:h-12" aria-hidden="true">
+                <Image src="/home/emblem-gold.png" alt="" fill sizes="48px" priority
+                  className={`object-contain transition-opacity duration-300 ${isTransparent ? 'opacity-100' : 'opacity-0'}`} />
+                <Image src="/home/emblem-color.png" alt="" fill sizes="48px" priority
+                  className={`object-contain transition-opacity duration-300 ${isTransparent ? 'opacity-0' : 'opacity-100'}`} />
+              </span>
+            )}
             Parinay Oils
           </Link>
 
@@ -104,7 +114,8 @@ export default function Header() {
           />
           <div className="absolute right-0 top-0 h-full w-[min(280px,85vw)] bg-white shadow-2xl flex flex-col">
             <div className="flex items-center justify-between px-6 py-5 border-b border-[#E5E0D5]">
-              <Link href="/" onClick={() => setMenuOpen(false)} className="font-display font-semibold text-xl text-[#1A1A1A]">
+              <Link href="/" onClick={() => setMenuOpen(false)} className={`${isHome ? 'flex items-center gap-2.5 ' : ''}font-display font-semibold text-xl text-[#1A1A1A]`}>
+                {isHome && <Image src="/home/emblem-color.png" alt="" width={36} height={36} />}
                 Parinay Oils
               </Link>
               <button
